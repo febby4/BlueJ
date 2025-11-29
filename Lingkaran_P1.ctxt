@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Lingkaran_P1
+comment1.params=r
+comment1.target=Lingkaran_P1(double)
+comment2.params=
+comment2.target=double\ getKeliling()
+comment3.params=
+comment3.target=double\ getLuas()
+numComments=4

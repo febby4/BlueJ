@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=konsP6_Par
+comment1.params=nama1\ umur1
+comment1.target=konsP6_Par(java.lang.String,\ int)
+comment2.params=
+comment2.target=void\ info()
+numComments=3

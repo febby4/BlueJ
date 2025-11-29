@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=return_P5
+comment1.params=p\ l\ t
+comment1.target=int\ Luasbalok(int,\ int,\ int)
+comment2.params=a\ t
+comment2.target=double\ Luassegi3(double,\ double)
+comment3.params=tugas\ uts\ uas
+comment3.target=int\ raport(int,\ int,\ int)
+numComments=4

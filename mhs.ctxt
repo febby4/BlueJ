@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=mhs
+comment1.params=nama\ npm
+comment1.target=mhs(java.lang.String,\ java.lang.String)
+comment2.params=tugas\ uts\ uas
+comment2.target=mhs(int,\ int,\ int)
+comment3.params=
+comment3.target=double\ total()
+comment4.params=
+comment4.target=void\ tampil1()
+comment5.params=
+comment5.target=void\ tampil2()
+numComments=6
